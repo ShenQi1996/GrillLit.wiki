@@ -6,8 +6,9 @@ Oftentimes groups of people want to get together in the summer to have fun outsi
 
 ## About
 This app is all about getting friends and family together to enjoy some nice delicious barbeque.
+Find grilling events that were created by others within your locality, allowing you to be able to socialize and network with others who love good food and enjoy the company of others. 
 
-To create:
+### To create:
 
 > Build a DB to store user-specific information
 > Create frontend components for GrillLit web application for user interaction
