@@ -1,21 +1,24 @@
 # GrillLit
-GrillLit is a networking app for those that want to get together and grill. A user will create an event and invite other users. The event will have items that will need to be brought and as user’s join the event they can check off what they wish to bring. User’s will also be able to view the location of the GrillLit event on a map.
+GrillLit is a networking app for those that want to get together and grill. A user will create an event and invite other users. The event will have items that will need to be brought and as the user joins the event they can check off what they wish to bring. Users will also be able to view the location of the GrillLit event on a map.
 
 ## Background and Overview
-Often times groups of people want to get together in the summer to have fun outside and get their grill's lit. The issue that GrillLit solves the the chaotic process of coordinating who brings what and how much. GrillLit allows a user to create an event with specified items to bring, the event creater will also be able to invite user's. The individual users will then get an invite and upon acceptance they will choose of the remaining items where they will bring the GrillLit event.
+Oftentimes groups of people want to get together in the summer to have fun outside and get their grill's lit. The issue that GrillLit solves the chaotic process of coordinating who brings what and how much. GrillLit allows a user to create an event with specified items to bring, the event creator will also be able to invite users. The individual users will then get an invite and upon acceptance, they will choose the remaining items where they will bring the GrillLit event.
+
+## About
+This app is all about getting friends and family together to enjoy some nice delicious barbeque.
 
 To create:
 
-> Build a DB to store user specific information
+> Build a DB to store user-specific information
 > Create frontend components for GrillLit web application for user interaction
 > Create backend tables for related user interactions such as creating events
 
 ## Functionality and MVP
-Splash page where user's can navigate to the rest of the web application
+Splash page where the users can navigate to the rest of the web application
 User authentication for sign up and log in (dedicated pages)
 Ability to create events and invite user's giving the invites item options to select from upon accepting the invite
-Google map feature where user's can view the location of the event on a map
-User's will be able to search for specific titles from all events MVPs
+Google map feature where the users can view the location of the event on a map
+Users will be able to search for specific titles from all events MVPs
 
 User Auth/ Splash Page
 Events
