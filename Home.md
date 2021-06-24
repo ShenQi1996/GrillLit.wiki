@@ -4,10 +4,6 @@ GrillLit is a networking app for those that want to get together and grill. A us
 ## Background and Overview
 Oftentimes groups of people want to get together in the summer to have fun outside and get their grill's lit. The issue that GrillLit solves the chaotic process of coordinating who brings what and how much. GrillLit allows a user to create an event with specified items to bring, the event creator will also be able to invite users. The individual users will then get an invite and upon acceptance, they will choose the remaining items where they will bring the GrillLit event.
 
-## About
-This app is all about getting friends and family together to enjoy some nice delicious barbeque.
-Find grilling events that were created by others within your locality, allowing you to be able to socialize and network with others who love good food and enjoy the company of others. 
-
 ### To create:
 
 > Build a DB to store user-specific information
